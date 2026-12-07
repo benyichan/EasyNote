@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+local.properties
+
+# 签名密钥（绝不入库）
+keystore/
+keystore.properties
+
+# 日志
+*.log
+build-log.txt
+test-log.txt
+render-test-log.txt
+connected-log.txt
+all-test-log.txt
+
+# 临时
+.mimosa/
+smoke/
