@@ -57,7 +57,7 @@ object StatsAggregator {
             .groupingBy { it }
             .eachCount()
         // 结尾对齐到本周周日，起点对齐到 (weeks-1) 周前的周一
-        val end = endDate.plusDays((7 - endDate.dayOfWeek.value % 7).toLong() % 7) // 本周日
+        val end = endDate.plusDays((7 - endDate.dayOfWeek.value).toLong() % 7) // 本周日（周日当天=自己）
         val start = end.minusDays((weeks * 7 - 1).toLong())
         val columns = mutableListOf<List<DayHeat>>()
         var cursor = start
